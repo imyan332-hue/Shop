@@ -1,0 +1,1116 @@
+<!DOCTYPE html>
+<html lang="bn"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Sopping Zone</title>
+
+<!-- গুগল সার্চ কনসোল ভেরিফিকেশন ট্যাগ -->
+<meta name="google-site-verification" content="RkWrr-RkgKgEad5NaQacJ2qSO7TCwHSkKNnNuTElz7k" />
+
+<link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>*{margin:0;padding:0;box-sizing:border-box;font-family:'Hind Siliguri',sans-serif}body{background:#f6f7fb;padding-bottom:85px}.header{background:linear-gradient(135deg,#ff4d00,#ff8a00);padding:14px;color:#fff;border-radius:0 0 20px 20px;position:sticky;top:0;z-index:999}.top{display:flex;justify-content:space-between;align-items:center}.logo{font-size:26px;font-weight:800;cursor:pointer;user-select:none}.logo b{background:#111;padding:0 6px;border-radius:6px}.bell{font-size:22px;position:relative;cursor:pointer}.bell span{position:absolute;top:-8px;right:-8px;background:#111;color:#fff;font-size:10px;padding:2px 6px;border-radius:20px}.search{background:#fff;display:flex;border-radius:30px;overflow:hidden;margin-top:12px}.search input{flex:1;border:none;padding:12px;outline:none;font-size:15px}.search button{background:#111;color:#fff;border:none;padding:0 18px;cursor:pointer}.page{display:none}.page.active{display:block}.slider{margin:12px;border-radius:18px;overflow:hidden;position:relative;height:190px;background:#fff;cursor:pointer}.slider img{width:100%;height:190px;object-fit:contain;position:absolute;inset:0;opacity:0;transition:.6s}.slider img.active{opacity:1}.dots{position:absolute;bottom:10px;left:0;right:0;text-align:center;z-index:2}.dots span{display:inline-block;width:9px;height:9px;background:rgba(255,255,255,.6);border-radius:50%;margin:0 3px;cursor:pointer}.dots span.active{background:#ff4d00;width:22px;border-radius:10px}
+
+/* গোল্ডেন ও কমলা স্টিকার */
+.sticker-wrap{display:flex;justify-content:center;margin:8px 12px 4px}
+.biplob-sticker{
+  position:relative;
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  flex-wrap:wrap;
+  gap:5px;
+  padding:8px 20px;
+  border-radius:50px;
+  background:linear-gradient(135deg,#ff4d00 0%,#ff8a00 40%,#ffd700 80%,#ffaa00 100%);
+  color:#fff;
+  font-size:14px;
+  font-weight:800;
+  letter-spacing:0.5px;
+  border:2px solid #fff3cd;
+  box-shadow:0 4px 18px rgba(255,106,0,0.5), inset 0 2px 3px rgba(255,255,255,0.8);
+  overflow:hidden;
+  text-shadow:0 1px 2px rgba(0,0,0,0.35);
+  animation:stickerPulse 2.2s infinite ease-in-out;
+}
+.biplob-sticker .madok-highlight{
+  color:#000000;
+  font-size:18px;
+  font-weight:800;
+  text-shadow:none;
+  padding:0 2px;
+}
+.biplob-sticker::after{
+  content:"";
+  position:absolute;
+  top:-50%;
+  left:-75%;
+  width:50%;
+  height:200%;
+  background:linear-gradient(to right,rgba(255,255,255,0) 0%,rgba(255,255,255,0.8) 50%,rgba(255,255,255,0) 100%);
+  transform:rotate(25deg);
+  animation:stickerShine 2.5s infinite;
+}
+@keyframes stickerShine{
+  0%{left:-75%}
+  60%{left:135%}
+  100%{left:135%}
+}
+@keyframes stickerPulse{
+  0%,100%{transform:scale(1)}
+  50%{transform:scale(1.035)}
+}
+
+.sec{padding:12px}.daraz-flash{background:#fff;margin:12px;border-radius:14px;padding:12px 16px;display:flex;justify-content:space-between;align-items:center;box-shadow:0 2px 8px rgba(0,0,0,.06)}.contact-title{color:#000000;font-weight:800;font-size:18px}.care-btn{display:inline-flex;align-items:center;justify-content:center;width:46px;height:46px;background:linear-gradient(135deg,#0088cc,#00aaff);color:#fff;border-radius:50%;font-size:26px;text-decoration:none;box-shadow:0 3px 10px rgba(0,136,204,0.35);transition:0.2s}.care-btn:active{transform:scale(0.92)}.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:10px}.card{background:#fff;border-radius:16px;overflow:hidden;box-shadow:0 3px 12px rgba(0,0,0,.07);cursor:pointer;position:relative}.card-img-wrap{position:relative}.card img{width:100%;height:150px;object-fit:cover}.discount-badge{position:absolute;top:8px;left:8px;background:#ff4d00;color:#fff;font-size:10px;font-weight:700;padding:3px 6px;border-radius:6px}.card .p{padding:10px}.price{color:#ff4d00;font-weight:800;font-size:15px}.old{color:#999;text-decoration:line-through;font-size:12px;margin-left:4px}.rating-star{color:#f59e0b;font-size:11px;margin-top:3px}.btn-row{display:flex;gap:6px;margin-top:8px}.btn-cart{flex:1;background:#fff;color:#ff4d00;border:1.5px solid #ff4d00;padding:8px;border-radius:10px;font-weight:700;cursor:pointer}.btn-buy{flex:1;background:#ff4d00;color:#fff;border:none;padding:8px;border-radius:10px;font-weight:700;cursor:pointer}.qty-box{display:flex;align-items:center;gap:8px;margin-top:8px;background:#f8f8f8;padding:6px;border-radius:10px;justify-content:center}.qty-btn{width:30px;height:30px;border:none;background:#ff4d00;color:#fff;font-size:16px;font-weight:800;border-radius:8px;cursor:pointer}.qty-num{font-weight:800}.bottom{position:fixed;bottom:0;left:0;right:0;background:#fff;display:flex;justify-content:space-around;padding:10px 0 14px;z-index:999;border-radius:16px 16px 0 0;box-shadow:0 -4px 20px rgba(0,0,0,.08)}.bottom div{text-align:center;font-size:11px;color:#888;position:relative;cursor:pointer;text-decoration:none}.bottom .active{color:#ff4d00;font-weight:700}.badge{position:absolute;top:-6px;right:8px;background:#ff4d00;color:#fff;font-size:10px;padding:2px 6px;border-radius:20px}.box{background:#fff;margin:12px;border-radius:16px;padding:16px}input,textarea,select{width:100%;padding:13px;margin:7px 0;border:1.5px solid #eee;border-radius:12px;background:#fafafa;outline:none}.phone-field{font-size:19px;font-weight:800;letter-spacing:0.6px}.phone-big-display{font-size:20px;font-weight:800;color:#111}.btn{width:100%;padding:14px;background:#ff4d00;color:#fff;border:none;border-radius:12px;font-weight:800;cursor:pointer}.btn2{background:#fff;color:#ff4d00;border:1.5px solid #ff4d00}.profile{background:linear-gradient(135deg,#ff4d00,#ff8a00);color:#fff;padding:16px;border-radius:14px;display:flex;justify-content:space-between;align-items:center}.avatar{width:55px;height:55px;background:#fff;color:#ff4d00;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:800}.points-badge{background:#FFD700;color:#111;padding:8px 12px;border-radius:20px;font-weight:800;text-align:center;font-size:13px}.msg{background:#fff;margin:0 12px 10px;padding:12px;border-radius:12px}.msg img{width:50px;height:50px;border-radius:8px;object-fit:cover}.cart-item{background:#fff;margin:0 12px 10px;padding:12px;border-radius:12px;display:flex;gap:10px;align-items:center}.cart-item img{width:65px;height:65px;border-radius:10px;object-fit:cover}.delivery-box{background:#e8f5e9;padding:12px;border-radius:10px;border:1px dashed #4caf50;margin:10px 0}.cancel-btn{background:#fff;color:#d32f2f;border:1.5px solid #d32f2f;padding:7px 12px;border-radius:8px;font-weight:700}.thank-wrap{text-align:center;padding:24px 16px}.thank-big{font-size:48px}.thank-title{font-size:28px;font-weight:800;color:#ff4d00;margin:8px 0}.point-box{background:linear-gradient(135deg,#FFD700,#ff8a00);padding:16px;border-radius:16px;margin:14px 12px}.label{font-size:13px;font-weight:700;color:#333;margin-top:8px;display:block}.error{color:#d32f2f;font-size:13px;display:none}.advance-due-box{background:#fff3e0;border:2px solid #ff4d00;color:#bf360c;border-radius:14px;padding:14px;text-align:center;font-size:20px;font-weight:800;margin:12px 0}.call-confirm-box{background:linear-gradient(135deg,#ff4d00,#ff8a00);color:#fff;border-radius:16px;padding:16px;margin:12px 0;text-align:center;box-shadow:0 4px 14px rgba(255,77,0,0.22)}.call-confirm-title{font-size:16px;font-weight:800;margin-bottom:8px}.call-confirm-num{background:#fff;color:#111;font-size:26px;font-weight:800;padding:12px;border-radius:12px;cursor:pointer;letter-spacing:0.6px;user-select:all}.call-confirm-sub{font-size:12px;margin-top:6px;opacity:0.95}.noti{background:#fff;margin:0 12px 10px;padding:14px;border-radius:14px;display:flex;gap:10px}.noti img{width:70px;height:70px;border-radius:10px;object-fit:cover}.order-card{background:#f8f8f8;border:1px solid #eee;border-radius:12px;padding:12px;margin-bottom:10px}.owner-card{background:#111;color:#fff;border-radius:14px;padding:14px;margin:12px}.owner-order{background:#fff;color:#111;border-radius:12px;padding:12px;margin:8px 0}.detail-img{width:100%;height:320px;object-fit:cover;border-radius:16px;transition:0.2s}.thumb-row{display:flex;gap:10px;padding:10px;background:#fff;justify-content:center}.thumb-img{width:72px;height:72px;object-fit:cover;border-radius:10px;border:2px solid transparent;cursor:pointer;opacity:0.75;transition:0.2s}.thumb-img.active{border-color:#ff4d00;opacity:1;transform:scale(1.04)}.size-btn{padding:10px 18px;border:1.5px solid #ddd;background:#fff;border-radius:10px;font-weight:700;cursor:pointer}.size-btn.active{background:#ff4d00;color:#fff;border-color:#ff4d00}.summary-box{background:#fff7ed;border:1px dashed #ff8a00;padding:12px;border-radius:12px;margin:10px 0;line-height:1.65;white-space:pre-line}.sticky-buy{position:fixed;bottom:70px;left:12px;right:12px;display:flex;gap:10px;z-index:998}.auth-top{text-align:center;padding:20px 0 5px}.auth-top .big{font-size:48px}.auth-card{margin:12px}.due-banner{background:#e8f5e9;border:1.5px solid #2e7d32;color:#1b5e20;padding:14px;border-radius:12px;text-align:center;font-weight:800;font-size:16px;margin-top:12px}
+</style></head><body>
+<div class="header">
+  <div class="top">
+    <div class="logo" onclick="logoTap()">Sopping<b>Zone</b></div>
+    <div class="bell" onclick="clearSearchAndGo('noti')">🔔 <span id="notiCount">2</span></div>
+  </div>
+  <div class="search">
+    <input id="searchInp" placeholder="Search Sopping Zone..." onfocus="goToSearch()" oninput="doSearch()">
+    <button onclick="doSearch()">🔍</button>
+  </div>
+</div>
+
+<div id="page-home" class="page active">
+  <div id="bannerWrap">
+    <div class="slider" id="slider" onclick="nextSlide()" title="ব্যানার পরিবর্তন করতে ক্লিক করুন">
+      <img src="https://imgshare.cc/i/rfauotz9.webp" alt="Banner 1" class="active">
+      <img src="https://imgshare.cc/i/8i20yhqu.webp" alt="Banner 2">
+      <img src="https://imgshare.cc/i/gm26hnrs.webp" alt="Banner 3">
+      <img src="https://imgshare.cc/i/9f7nmhns.webp" alt="Banner 4">
+      <img src="https://imgshare.cc/i/rt4604s1.webp" alt="Banner 5">
+      <div class="dots" onclick="event.stopPropagation()">
+        <span class="active" onclick="setSlide(0)"></span>
+        <span onclick="setSlide(1)"></span>
+        <span onclick="setSlide(2)"></span>
+        <span onclick="setSlide(3)"></span>
+        <span onclick="setSlide(4)"></span>
+      </div>
+    </div>
+    
+    <div class="sticker-wrap">
+      <div class="biplob-sticker">এখানে সকল প্রকার <span class="madok-highlight">মাদক দ্রব্য</span> পাওয়া যায়</div>
+    </div>
+  </div>
+
+  <div class="daraz-flash" id="flashBar">
+    <div class="contact-title">আমাদের সাথে যোগাযোগ করুন</div>
+    <a href="https://t.me/Patiha2" target="_blank" class="care-btn" title="Customer Care (@Patiha2)">🎧</a>
+  </div>
+  
+  <div class="sec">
+    <h3><span id="secTitle">🔥 ট্রেন্ডিং কালেকশন</span> <span id="searchResult" style="font-size:13px;color:#ff4d00"></span></h3>
+    <div class="grid" id="grid"></div>
+    <p id="noResult" style="display:none;text-align:center;padding:20px">😔 এই প্রোডাক্ট পাওয়া যায়নি</p>
+  </div>
+</div>
+
+<div id="page-product" class="page"><div class="box"><button class="btn-cart" onclick="showPage('home')">⬅️ ফিরে যান</button></div><div id="productDetail"></div><div style="height:70px"></div></div>
+
+<!-- LOGIN PAGE -->
+<div id="page-login" class="page"><div class="auth-top"><div class="big">👋</div><h2>লগইন করুন</h2><p style="color:#888">Sopping Zone এ স্বাগতম</p></div><div class="box auth-card"><span class="label">মোবাইল নাম্বার (১১ ডিজিট) *</span><input id="lPhone" class="phone-field" placeholder="যেমন: 01712345678 বা ০১৭১২৩৪৫৬৭৮" oninput="handlePhoneInput(this)"><span class="label">পাসওয়ার্ড *</span><input id="lPass" type="password" placeholder="পাসওয়ার্ড"><button class="btn" onclick="login()">লগইন করুন ➜</button><p id="lMsg" style="text-align:center;color:green;margin-top:8px"></p><p id="lError" style="text-align:center;color:red;margin-top:8px"></p><div style="text-align:center;margin-top:14px;color:#666">অ্যাকাউন্ট নেই? <b style="color:#ff4d00;cursor:pointer" onclick="showPage('register')">রেজিস্ট্রেশন করুন</b></div><button class="btn btn2" style="margin-top:12px" onclick="showPage('home')">⬅️ হোমে ফিরে যান</button></div></div>
+
+<!-- REGISTER PAGE -->
+<div id="page-register" class="page"><div class="auth-top"><div class="big">📝</div><h2>রেজিস্ট্রেশন করুন</h2><p style="color:#888">একবার করলেই মোবাইলে সেভ থাকবে</p></div><div class="box auth-card"><span class="label">আপনার নাম *</span><input id="rName" placeholder="আপনার নাম"><span class="label">মোবাইল নাম্বার (১১ ডিজিট) *</span><input id="rPhone" class="phone-field" placeholder="যেমন: 01712345678 বা ০১৭১২৩৪৫৬৭৮" oninput="handlePhoneInput(this)"><p class="error" id="regPhoneError">❌ মোবাইল নাম্বার ভুল (০১৩, ০১৮, ০১৭, ০১৯, ০১৬, ০১৫ দিয়ে শুরু এবং ১১ ডিজিট হতে হবে)</p><span class="label">পাসওয়ার্ড *</span><input id="rPass" type="password" placeholder="পাসওয়ার্ড (কমপক্ষে ৪ ডিজিট)"><button class="btn" onclick="register()">রেজিস্টার করুন ✅</button><p id="rMsg" style="text-align:center;color:green;margin-top:8px"></p><p id="rError" style="text-align:center;color:red;margin-top:8px"></p><div style="text-align:center;margin-top:14px;color:#666">আগে অ্যাকাউন্ট আছে? <b style="color:#ff4d00;cursor:pointer" onclick="showPage('login')">লগইন করুন</b></div><button class="btn btn2" style="margin-top:12px" onclick="showPage('home')">⬅️ হোমে ফিরে যান</button></div></div>
+
+<!-- OWNER PANEL -->
+<div id="page-owner" class="page">
+  <div id="ownerLock" class="box" style="text-align:center"><h2>🔒 গোপন কোড</h2><input id="ownerCode" type="password" placeholder="কোড - 49109"><button class="btn" onclick="unlockOwner()">খুলুন</button><p id="ownerMsg" style="color:red"></p><button class="btn btn2" style="margin-top:8px" onclick="showPage('home')">⬅️ হোমে ফিরে যান</button></div>
+  <div id="ownerPanel" style="display:none">
+    <div class="owner-card"><h2>👋 স্বাগতম মালিক!</h2><div style="display:flex;gap:10px;margin-top:12px;text-align:center"><div style="flex:1;background:#ff4d00;padding:12px;border-radius:12px"><b style="font-size:20px" id="ownerTotalOrders">0</b><br>মোট অর্ডার</div><div style="flex:1;background:#4caf50;padding:12px;border-radius:12px"><b style="font-size:20px" id="ownerTotalSales">৳0</b><br>মোট বিক্রি</div><div style="flex:1;background:#FFD700;color:#111;padding:12px;border-radius:12px"><b style="font-size:20px" id="ownerTotalProducts">0</b><br>মোট পণ্য</div></div></div>
+    
+    <div class="box">
+      <h3>🚚 ডেলিভারি ও পেমেন্ট সেটআপ</h3>
+      <span class="label">বর্তমান ডেলিভারি চার্জ (টাকা)</span>
+      <input id="settingDelivery" type="number" placeholder="যেমন: 0">
+      <button class="btn" onclick="saveDeliveryCharge()">💾 সেটিং আপডেট করুন</button>
+      <p id="deliveryMsg" style="color:green;text-align:center;margin-top:6px"></p>
+    </div>
+
+    <div class="box">
+      <h3>➕ নতুন পণ্য এড করুন</h3>
+      <span class="label">পণ্যের নাম *</span><input id="newPName" placeholder="যেমন: Royal Challenge Classic Malt Whisky">
+      
+      <span class="label">🔑 সার্চ কিউওয়ার্ডসমূহ (কমা দিয়ে কমপক্ষে ১০টি বা পছন্দমতো লিখুন)</span>
+      <input id="newPKeywords" placeholder="যেমন: royal challenge, whisky, হুইস্কি, @Patiha2">
+      <small style="color:#666;display:block;margin-top:-3px;margin-bottom:6px">কাস্টমার এই শব্দগুলোর যেকোনো একটি লিখে সার্চ করলেই পণ্যটি সামনে চলে আসবে।</small>
+
+      <span class="label">প্রতি ধাপের দাম *</span><input id="newPPrice" type="number" placeholder="যেমন: 1900">
+      <span class="label">আগের দাম (ডিসকাউন্ট)</span><input id="newPOld" type="number" placeholder="যেমন: 2100">
+      <span class="label">ক্যাটাগরি</span>
+      <select id="newPCat">
+        <option value="special">Special</option>
+        <option value="fashion">Fashion</option>
+        <option value="skincare">Skin Care</option>
+        <option value="serum">Skin Serum</option>
+        <option value="electronic">Electronics</option>
+        <option value="beauty">Beauty</option>
+        <option value="home">Home</option>
+        <option value="babytoy">Baby Toy</option>
+      </select>
+      
+      <div style="margin:12px 0;background:#f8f8f8;padding:10px;border-radius:10px;display:flex;align-items:center;gap:10px">
+        <input type="checkbox" id="hasSizeCheck" style="width:20px;height:20px;cursor:pointer" onchange="toggleSizeInput()">
+        <label for="hasSizeCheck" style="font-weight:700;cursor:pointer;font-size:14px">📏 এই পণ্যের সাইজ আছে (টিক দিলে সাইজ শো করবে)</label>
+      </div>
+
+      <div id="sizeInputBox" style="display:none">
+        <span class="label">সাইজগুলো দিন (কমা দিয়ে, যেমন: S,M,L,XL বা Free Size)</span>
+        <input id="newPSize" placeholder="S,M,L,XL">
+      </div>
+
+      <span class="label">সামারি ১</span><input id="newPSum1" placeholder="যেমন: এটি ভারতের একটি জনপ্রিয় ব্লেন্ডেড হুইস্কি">
+      <span class="label">সামারি ২</span><input id="newPSum2" placeholder="যেমন: টেলিগ্রাম ইউজারনেম : @Patiha2">
+      <span class="label">ছবি ১ (প্রধান বড় ছবি) *</span><input id="newPImg" placeholder="প্রথম ছবির লিংক">
+      <span class="label">ছবি ২ (ছোট ছবি - অপশনাল)</span><input id="newPImg2" placeholder="দ্বিতীয় ছবির লিংক">
+      <span class="label">ছবি ৩ (ছোট ছবি - অপশনাল)</span><input id="newPImg3" placeholder="তৃতীয় ছবির লিংক">
+      <button class="btn" onclick="addNewProduct()">✅ পণ্য এড করুন</button>
+      <p id="addPMsg" style="color:green;text-align:center"></p>
+    </div>
+    
+    <div class="box"><h3>📦 আমার সব পণ্য (এডিট/ডিসকাউন্ট পরিবর্তন)</h3><div id="ownerProductList"></div></div>
+    <div class="box"><h3>📦 সব অর্ডার</h3><div id="ownerOrderList"></div><p id="ownerNoOrder" style="color:#999;text-align:center">এখনো কোনো অর্ডার আসেনি</p></div>
+    <div class="box"><h3>👥 কাস্টমার লিস্ট</h3><div id="ownerUserList"></div></div>
+    <div class="box"><button class="btn btn2" onclick="showPage('home')">⬅️ হোমে ফিরে যান</button></div>
+  </div>
+</div>
+
+<div id="page-noti" class="page"><div class="box"><h2>🔔 নোটিফিকেশন</h2></div><div class="noti"><img src="https://imgshare.cc/i/rfauotz9.webp" alt="Image"><div><b>✨ নতুন কালেকশন এসেছে!</b><br><button class="btn-cart" style="margin-top:6px" onclick="showPage('home')">দেখুন ➜</button></div></div></div>
+<div id="page-msg" class="page"><div class="box"><h2>💬 মেসেজ</h2></div><div id="msgList"></div><div id="noMsg" style="text-align:center;padding:30px;color:#999">📭 এখনো কোনো মেসেজ নেই</div></div>
+
+<div id="page-cart" class="page">
+  <div class="box"><h2>🛒 আমার কার্ট</h2><p id="cartEmpty" style="color:#666">কার্ট খালি</p></div>
+  <div id="cartList"></div>
+  <div class="box" id="cartTotalBox" style="display:none">
+    <div style="display:flex;justify-content:space-between;margin-bottom:6px"><span>মোট পরিমাণ</span><b id="cartQtyShow">1 পিছ</b></div>
+    <div style="display:flex;justify-content:space-between;margin-bottom:6px"><span>পণ্যের মোট বিল</span><b id="subTotal">৳1900</b></div>
+    <div style="display:flex;justify-content:space-between;margin-bottom:6px;color:#d84315"><span>অগ্রিম দিতে হবে</span><b id="cartAdvanceShow">৳500</b></div>
+    <div style="display:flex;justify-content:space-between;border-top:1px dashed #ddd;padding-top:8px"><b>বাকি বিল (হাতে পেয়ে)</b><b id="cartDueShow" style="color:#ff4d00">৳1400</b></div>
+    <button class="btn" style="margin-top:12px" onclick="goCheckout()">Buy Now ➜</button>
+    <button class="btn btn2" style="margin-top:8px" onclick="showPage('home')">আরো কেনাকাটা করুন</button>
+  </div>
+  <div id="checkoutBox" style="display:none">
+    <div class="box">
+      <h2>📦 অর্ডার সামারি</h2>
+      <div id="checkoutSummary"></div>
+      <div class="delivery-box">🚚 <b>ডেলিভারি তারিখ:</b> <span id="deliveryDate"></span><br><small>৩ দিন পর পণ্য হাতে পাবেন</small></div>
+      <h2 style="margin-top:12px">📍 ডেলিভারি ঠিকানা</h2>
+      <span class="label">আপনার নাম *</span><input id="cName" placeholder="আপনার নাম (বাংলা বা ইংরেজি)">
+      <span class="label">মোবাইল (১১ ডিজিট) *</span><input id="cPhone" class="phone-field" placeholder="মোবাইল নাম্বার (বাংলা বা ইংরেজি)" oninput="handlePhoneInput(this)"><p class="error" id="phoneError">❌ মোবাইল নাম্বার ভুল (০১৩, ০১৮, ০১৭, ০১৯, ০১৬, ০১৫ দিয়ে শুরু এবং ১১ ডিজিট হতে হবে)</p>
+      <span class="label">জেলা *</span><input id="cDistrict" placeholder="জেলা">
+      <span class="label">উপজেলা *</span><input id="cUpazila" placeholder="উপজেলা">
+      <span class="label">গ্রাম / মহল্লা *</span><input id="cVillage" placeholder="গ্রাম / মহল্লা">
+      <span class="label">বাকি ঠিকানা *</span><textarea id="cRest" placeholder="বাকি ঠিকানা"></textarea>
+
+      <button class="btn" onclick="placeOrder()">✅ ওয়াডার কনফার্ম করুন</button>
+    </div>
+  </div>
+</div>
+
+<div id="page-account" class="page"><div id="notLogin" class="box" style="text-align:center"><div style="font-size:48px">👤</div><h2>আপনি লগইন করেননি</h2><p style="color:#888;margin:8px 0">অর্ডার করতে আগে লগইন / রেজিস্ট্রেশন করেন</p><button class="btn" onclick="showPage('login')">লগইন করুন</button><button class="btn btn2" style="margin-top:10px" onclick="showPage('register')">নতুন অ্যাকাউন্ট বানান</button></div><div id="isLogin" style="display:none"><div class="box"><div class="profile"><div style="display:flex;gap:12px;align-items:center"><div class="avatar" id="avatarLetter">A</div><div><h3 id="profileName">নাম</h3><p id="profilePhone" class="phone-big-display">017...</p></div></div><div class="points-badge">⭐ <span id="profilePoints">0</span><br>পয়েন্ট</div></div><p style="margin-top:10px;font-size:13px;color:#666">১ অর্ডার = ২০ পয়েন্ট | ✅ এই মোবাইলে সেভ আছে</p></div><div class="box"><h3>✏️ নাম ও লোকেশন এডিট</h3><span class="label">নাম</span><input id="editName"><span class="label">মোবাইল (১১ ডিজিট)</span><input id="editPhone" class="phone-field" oninput="handlePhoneInput(this)"><span class="label">জেলা</span><input id="editDistrict"><span class="label">উপজেলা</span><input id="editUpazila"><span class="label">গ্রাম / মহল্লা</span><input id="editVillage"><span class="label">বাকি ঠিকানা</span><textarea id="editAddress"></textarea><button class="btn" onclick="saveProfile()">💾 সেভ করুন</button><p id="saveMsg" style="color:green;text-align:center"></p></div><div class="box"><h3>📍 সেভ করা ঠিকানা</h3><p id="profileAddress">এখনো সেভ হয়নি</p></div><div class="box"><h3>📜 আমার অর্ডার হিস্ট্রি</h3><div id="userOrderHistory"></div><p id="noHistory" style="color:#999;text-align:center">এখনো কোনো অর্ডার করেননি</p></div><div class="box"><button class="btn btn2" onclick="logout()">লগআউট</button></div></div></div>
+
+<!-- ORDER CONFIRMATION & ADVANCE PAGE -->
+<div id="page-thankyou" class="page">
+  <div class="thank-wrap">
+    <div class="thank-big">🎉</div>
+    <div class="thank-title">দয়াকরে কল করে অর্ডার কনফার্ম করুন ❤️</div>
+    <p style="color:#666">আপনার বন্ধুদের সাথে শেয়ার করে জিতে নিন বিষেশ পুরষ্কার। আমাদের সাথে যোগাযোগ করুন টেলিগ্রাম আইডি :@Patiha2</p>
+  </div>
+  <div class="box" id="thankOrderInfo"></div>
+  <div class="point-box">
+    <div>🎁 আপনি পেয়েছেন</div>
+    <div style="font-size:32px;font-weight:800">+<span id="earnedPoints">20</span> পয়েন্ট ⭐</div>
+    <p>মোট পয়েন্ট: <b><span id="totalPointsThank">0</span></b></p>
+  </div>
+  <div class="box">
+    <button class="btn" onclick="showPage('home')">🛍️ আরো কেনাকাটা করুন</button>
+    <button class="btn btn2" style="margin-top:8px" onclick="showPage('msg')">💬 মেসেজে দেখুন</button>
+  </div>
+</div>
+
+<div class="bottom">
+  <div id="nav-home" class="active" onclick="clearSearchAndGo('home')">🏠<br>Home</div>
+  <div id="nav-msg" onclick="clearSearchAndGo('msg')">💬<br>Message <span class="badge" id="msgCount">0</span></div>
+  <div onclick="window.open('https://t.me/Patiha2', '_blank')" style="color:#0088cc; font-weight:700;">✈️<br>Telegram</div>
+  <div id="nav-cart" onclick="clearSearchAndGo('cart')">🛒<br>Cart <span class="badge" id="cartCount">0</span></div>
+  <div id="nav-account" onclick="clearSearchAndGo('account')">👤<br>Account</div>
+</div>
+
+<script>
+const OWNER_CODE = "49109";
+
+const TG_BOT_TOKEN = "9105303966:AAHPbO3Czm4F1QohvasvgQ8g7VZrQDmS-18";
+const TG_CHAT_ID = "6145768235";
+
+function sendTelegramOrderNotification(orderDetails){
+  let text = `📦 *নতুন অর্ডার ডিটেইলস!*%0A%0A` +
+             `🛍️ *প্রোডাক্ট:* ${orderDetails.items}%0A` +
+             `🔢 *পরিমাণ:* ${orderDetails.quantityLabel}%0A` +
+             `👤 *নাম:* ${orderDetails.name}%0A` +
+             `📞 *নাম্বার:* ${orderDetails.phone}%0A` +
+             `📍 *লোকেশন:* ${orderDetails.district}, ${orderDetails.upazila}, ${orderDetails.address}%0A` +
+             `💰 *মোট দাম:* ৳${orderDetails.subTotal}%0A` +
+             `💳 *অগ্রিম দিতে হবে:* ৳${orderDetails.advancePaid}%0A` +
+             `💵 *বাকি টাকা:* ৳${orderDetails.dueAmount}%0A` +
+             `📞 *কল কনফার্ম নাম্বার:* ${orderDetails.callConfirmNumber || "09658825851"}%0A` +
+             `🚚 *ডেলিভারি তারিখ:* ${orderDetails.deliveryDate}`;
+             
+  let url = `https://api.telegram.org/bot${TG_BOT_TOKEN}/sendMessage?chat_id=${TG_CHAT_ID}&text=${encodeURIComponent(text)}&parse_mode=Markdown`;
+  if(navigator.sendBeacon){
+    navigator.sendBeacon(url);
+  }
+  fetch(url, { keepalive: true }).catch(err => console.log("Telegram Error:", err));
+}
+
+const ROYAL_DESC_1 = `এটি ভারতের একটি জনপ্রিয় ব্লেন্ডেড হুইস্কি, যা ইউনাইটেড স্পিরিটস লিমিটেড (United Spirits Limited) তৈরি করে
+ব্লেন্ড: এতে আমদানিকৃত স্কচ মল্ট, ভারতীয় মল্ট এবং শস্য বা মোলাসেস-ভিত্তিক স্পিরিটের মিশ্রণ থাকে
+অ্যালকোহলের মাত্রা: বাজার ও সংস্করণভেদে সাধারণত প্রায় ৪০% থেকে ৪২.৮% ABV (অ্যালকোহল বাই ভলিউম) হয়ে থাকে।`;
+
+const ROYAL_DESC_2 = `যারা আমাদের থেকে নিয়ে ব্যাবসা করবেন তারা আমাদের টেলিগ্রামে মেসেজ করুন।
+টেলিগ্রাম ইউজারনেম : @Patiha2`;
+
+let defaultProducts=[
+  {
+    id:1,
+    name:"গাঁজা",
+    keywords:"গাঁজা, মিয়ানমার গাঁজা, ইন্ডিয়ান গাঁজা, ganja, marijuana, cannabis, weed, @Patiha2, মাদক দ্রব্য, গাজা",
+    price:1350,
+    advancePerUnit:350,
+    unitName:"গ্রাম",
+    stepSize:100,
+    minQty:100,
+    old:1500,
+    cat:"special",
+    img:"https://imgshare.cc/i/cg9ttq1c.webp",
+    imgs:[
+      "https://imgshare.cc/i/cg9ttq1c.webp",
+      "https://imgshare.cc/i/95f2yhzl.webp",
+      "https://imgshare.cc/i/ycnbyig8.webp"
+    ],
+    hasSize:false,
+    sizes:[],
+    sum1:"আমাদের কাছে পাচ্ছেন মিয়ানমার এবং ইন্ডিয়ান গাঁজা একবার এর স্বাধ নিলেই আপনি বুঝতে পারবেন।",
+    sum2:"যারা আমাদের থেকে নিয়ে ব্যাবসা করবেন তারা আমাদের টেলিগ্রামে মেসেজ করুন। টেলিগ্রাম ইউজারনেম : @Patiha2"
+  },
+  {
+    id:2,
+    name:"ইয়াবা",
+    keywords:"ইয়াবা, মিয়ানমার ইয়াবা, ইন্ডিয়ার তৈরি ইয়াবা, ইন্ডিয়ান ইয়াবা, yaba, @Patiha2, মাদক দ্রব্য, পিস, পিছ, ইয়াবা",
+    price:210,
+    advancePerUnit:100,
+    unitName:"পিছ",
+    stepSize:1,
+    minQty:5,
+    old:250,
+    cat:"special",
+    img:"https://imgshare.cc/i/8g7w7gkq.webp",
+    imgs:[
+      "https://imgshare.cc/i/jqk1ops4.webp",
+    
+      "https://imgshare.cc/i/ymfkaicd.webp"
+    ],
+    hasSize:false,
+    sizes:[],
+    sum1:"আমাদের কাছে পাচ্ছেন মিয়ানমার এবং ইন্ডিয়ার তৈরি ইয়াবা একবার এর স্বাধ নিলেই আপনি বুঝতে পারবেন।",
+    sum2:"যারা আমাদের থেকে নিয়ে ব্যাবসা করবেন তারা আমাদের টেলিগ্রামে মেসেজ করুন। টেলিগ্রাম ইউজারনেম : @Patiha2"
+  },
+  {
+    id:3,
+    name:"হিরোইন",
+    keywords:"হিরোইন, ভেতনাম হিরোইন, ভিয়েতনাম হিরোইন, ইন্ডিয়ার তৈরি হিরোইন, ইন্ডিয়ান হিরোইন, heroin, @Patiha2, মাদক দ্রব্য, গ্রাম",
+    price:200,
+    advancePerUnit:100,
+    unitName:"গ্রাম",
+    stepSize:2,
+    minQty:10,
+    old:250,
+    cat:"special",
+    img:"https://imgshare.cc/i/5gnz9t90.webp",
+    imgs:[
+      "https://imgshare.cc/i/5gnz9t90.webp",
+      "https://imgshare.cc/i/t4hhg8tw.webp",
+      "https://imgshare.cc/i/amo9ysll.webp"
+    ],
+    hasSize:false,
+    sizes:[],
+    sum1:"আমাদের কাছে পাচ্ছেন ভেতনাম এবং ইন্ডিয়ার তৈরি হিরোইন একবার এর স্বাধ নিলেই আপনি বুঝতে পারবেন।",
+    sum2:"যারা আমাদের থেকে নিয়ে ব্যাবসা করবেন তারা আমাদের টেলিগ্রামে মেসেজ করুন। টেলিগ্রাম ইউজারনেম : @Patiha2"
+  },
+  {
+    id:4,
+    name:"Royal Challenge Classic Malt Whisky",
+    keywords:"Royal Challenge Classic Malt Whisky, royal challenge, whisky, হুইস্কি, ব্লেন্ডেড হুইস্কি, united spirits limited, malt whisky, @Patiha2, মাদক দ্রব্য, পিছ",
+    price:1900,
+    advancePerUnit:500,
+    unitName:"পিছ",
+    stepSize:1,
+    minQty:1,
+    old:2100,
+    cat:"special",
+    img:"https://imgshare.cc/i/r1e7u9ut.webp",
+    imgs:[
+      "https://imgshare.cc/i/r1e7u9ut.webp",
+      "https://imgshare.cc/i/lgoje3ws.webp"
+    ],
+    hasSize:false,
+    sizes:[],
+    sum1:ROYAL_DESC_1,
+    sum2:ROYAL_DESC_2
+  }
+];
+
+let products = JSON.parse(localStorage.getItem('allProducts_orderflow_v1') || 'null') || defaultProducts;
+
+function saveProducts(arr){
+  products = arr;
+  localStorage.setItem('allProducts_orderflow_v1', JSON.stringify(products));
+  render(products);
+}
+
+function getProductConfig(p){
+  if(p && p.name === "Royal Challenge Classic Malt Whisky"){
+    return {
+      unitName: p.unitName || "পিছ",
+      stepSize: p.stepSize || 1,
+      minQty: p.minQty || 1,
+      pricePerStep: p.price || 1900,
+      advancePerStep: p.advancePerUnit || 500
+    };
+  }
+  if(p && p.name === "হিরোইন"){
+    return {
+      unitName: p.unitName || "গ্রাম",
+      stepSize: p.stepSize || 2,
+      minQty: p.minQty || 10,
+      pricePerStep: p.price || 200,
+      advancePerStep: p.advancePerUnit || 100
+    };
+  }
+  if(p && p.unitName === "পিছ"){
+    return {
+      unitName: "পিছ",
+      stepSize: p.stepSize || 1,
+      minQty: p.minQty || 5,
+      pricePerStep: p.price || 210,
+      advancePerStep: p.advancePerUnit || 100
+    };
+  }
+  return {
+    unitName: p.unitName || "গ্রাম",
+    stepSize: p.stepSize || 100,
+    minQty: p.minQty || 100,
+    pricePerStep: p.price || 1350,
+    advancePerStep: p.advancePerUnit || 350
+  };
+}
+
+function calcItemTotals(p, stepsCount){
+  let cfg = getProductConfig(p);
+  let steps = Math.max(1, parseInt(stepsCount || 1));
+  let qtyValue = steps * cfg.stepSize;
+  let totalBill = steps * cfg.pricePerStep;
+  let advancePay = steps * cfg.advancePerStep;
+  let duePay = totalBill - advancePay;
+  return {
+    steps,
+    qtyValue,
+    qtyLabel: `${qtyValue} ${cfg.unitName}`,
+    unitName: cfg.unitName,
+    totalBill,
+    advancePay,
+    duePay
+  };
+}
+
+let cart=JSON.parse(localStorage.getItem('cart_orderflow_v1')||'[]');
+cart=cart.map(c=>({
+  ...c,
+  stepsCount: Math.max(1, parseInt(c.stepsCount || c.qty || 1))
+}));
+
+let user=JSON.parse(localStorage.getItem('user')||'null');
+let allUsers=JSON.parse(localStorage.getItem('allUsers')||'[]');
+let orders=JSON.parse(localStorage.getItem('myorders')||'[]');
+let messages=JSON.parse(localStorage.getItem('messages')||'[]');
+let points=parseInt(localStorage.getItem('points')||'0');
+let currentProduct=null, detailStepsCount=1;
+let logoClicks=0, logoTimer=null;
+
+function normalizeDigits(str){
+  const bn = "০১২৩৪৫৬৭৮৯";
+  const en = "0123456789";
+  return (str || "").split("").map(ch => {
+    let idx = bn.indexOf(ch);
+    if(idx >= 0) return en[idx];
+    if(en.indexOf(ch) >= 0) return ch;
+    return "";
+  }).join("");
+}
+
+function formatPreservingStyle(rawInput, normalizedEn){
+  const bn = "০১২৩৪৫৬৭৮৯";
+  const en = "0123456789";
+  let cleaned = (rawInput || "").split("").filter(ch => bn.indexOf(ch) >= 0 || en.indexOf(ch) >= 0).slice(0, 11);
+  let hasBn = cleaned.some(ch => bn.indexOf(ch) >= 0);
+  let hasEn = cleaned.some(ch => en.indexOf(ch) >= 0);
+  if(hasBn && !hasEn){
+    return cleaned.map(ch => {
+      let i = en.indexOf(ch);
+      return i >= 0 ? bn[i] : ch;
+    }).join("");
+  }
+  return normalizedEn.slice(0, 11);
+}
+
+function handlePhoneInput(el){
+  let raw = el.value || "";
+  let enDigits = normalizeDigits(raw).slice(0, 11);
+  el.value = formatPreservingStyle(raw, enDigits);
+}
+
+function isValidPhone(raw){
+  let enDigits = normalizeDigits(raw);
+  return /^(013|015|016|017|018|019)[0-9]{8}$/.test(enDigits);
+}
+
+let slideIdx=0;
+function setSlide(i){
+  let slideImgs=document.querySelectorAll('#slider img');
+  let slideDots=document.querySelectorAll('.dots span');
+  if(!slideImgs.length) return;
+  slideIdx=i % slideImgs.length;
+  slideImgs.forEach((im,idx)=>im.classList.toggle('active',idx==slideIdx));
+  slideDots.forEach((d,idx)=>d.classList.toggle('active',idx==slideIdx));
+}
+function nextSlide(){
+  let slideImgs=document.querySelectorAll('#slider img');
+  if(slideImgs.length > 0){
+    setSlide((slideIdx+1) % slideImgs.length);
+  }
+}
+setInterval(nextSlide, 3000);
+
+function logoTap(){
+  logoClicks++;
+  clearTimeout(logoTimer);
+  logoTimer=setTimeout(()=>{logoClicks=0;},1500);
+  if(logoClicks>=5){logoClicks=0;clearSearch();showPage('owner');}
+}
+
+function clearSearch(){
+  let inp = document.getElementById('searchInp');
+  if(inp) inp.value = "";
+  let banner = document.getElementById('bannerWrap');
+  if(banner) banner.style.display = 'block';
+  let flash = document.getElementById('flashBar');
+  if(flash) flash.style.display = 'flex';
+  document.getElementById('secTitle').innerText = "🔥 ট্রেন্ডিং কালেকশন";
+  document.getElementById('searchResult').innerText = "";
+  document.getElementById('noResult').style.display = 'none';
+  render(products);
+}
+
+function clearSearchAndGo(p){
+  clearSearch();
+  showPage(p);
+}
+
+function unlockOwner(){if(document.getElementById('ownerCode').value==OWNER_CODE){localStorage.setItem('ownerUnlocked','1');document.getElementById('ownerLock').style.display='none';document.getElementById('ownerPanel').style.display='block';renderOwner();}else{document.getElementById('ownerMsg').innerText="❌ ভুল কোড (49109 দিন)";}}
+
+function saveDeliveryCharge(){
+  let val = parseInt(document.getElementById('settingDelivery').value);
+  if(isNaN(val) || val < 0){alert("সঠিক মান দিন");return;}
+  document.getElementById('deliveryMsg').innerText = "✅ সেটিং সংরক্ষিত হয়েছে";
+  setTimeout(()=> document.getElementById('deliveryMsg').innerText = "", 3000);
+}
+
+function toggleSizeInput(){
+  let checked = document.getElementById('hasSizeCheck').checked;
+  document.getElementById('sizeInputBox').style.display = checked ? 'block' : 'none';
+}
+
+function renderOwner(){
+  if(localStorage.getItem('ownerUnlocked')!='1'){document.getElementById('ownerLock').style.display='block';document.getElementById('ownerPanel').style.display='none';return;}
+  document.getElementById('ownerLock').style.display='none';
+  document.getElementById('ownerPanel').style.display='block';
+
+  let totalSales=orders.reduce((s,o)=>s+(o.status!='cancelled'?(o.subTotal||o.total||0):0),0);
+  document.getElementById('ownerTotalOrders').innerText=orders.length;
+  document.getElementById('ownerTotalSales').innerText="৳"+totalSales;
+  document.getElementById('ownerTotalProducts').innerText=products.length;
+  
+  document.getElementById('ownerProductList').innerHTML=products.map(p=>{
+    let cfg = getProductConfig(p);
+    return `<div style="background:#f8f8f8;padding:12px;border-radius:10px;margin-bottom:10px">
+      <div style="display:flex;gap:10px;align-items:center">
+        <img src="${p.img}" style="width:50px;height:50px;border-radius:8px;object-fit:cover">
+        <div style="flex:1"><b>${p.name}</b><br>প্রতি ${cfg.stepSize} ${cfg.unitName} দাম: ৳${cfg.pricePerStep} | অগ্রিম: ৳${cfg.advancePerStep}</div>
+        <button onclick="deleteProduct(${p.id})" style="background:#ffe8e8;border:none;padding:8px 10px;border-radius:8px;cursor:pointer">❌</button>
+      </div>
+      <div style="display:flex;gap:6px;margin-top:8px">
+        <input type="number" id="editPrice_${p.id}" value="${cfg.pricePerStep}" placeholder="নতুন দাম" style="margin:0;padding:8px">
+        <input type="number" id="editOld_${p.id}" value="${p.old}" placeholder="নতুন আগের দাম" style="margin:0;padding:8px">
+        <button onclick="updateProductPrice(${p.id})" style="background:#4caf50;color:#fff;border:none;padding:8px 12px;border-radius:8px;font-weight:700;cursor:pointer">আপডেট</button>
+      </div>
+    </div>`;
+  }).join('');
+
+  document.getElementById('ownerOrderList').innerHTML=orders.slice().reverse().map(o=>`<div class="owner-order"><b>🧑 নাম: ${o.name} | 📞 নাম্বার: <span class="phone-big-display">${o.phone}</span></b><br>📦 প্রোডাক্ট: ${o.items} (${o.quantityLabel||""})<br>📍 লোকেশন: ${o.district||""}, ${o.upazila||""}, ${o.address||""}<br>💰 মোট: <b>৳${o.subTotal||o.total}</b> | অগ্রিম দিতে হবে: <b>৳${o.advancePaid||0}</b> | বাকি: <b>৳${o.dueAmount||0}</b><br>📞 কল নাম্বার: <b>09658825851</b> | ${o.status=="cancelled"?"❌ ক্যানসেল":"✅ কনফার্ম"}<br><small>${new Date(o.time).toLocaleString('bn-BD')} | ডেলিভারি: ${o.deliveryDate}</small></div>`).join('');
+  document.getElementById('ownerNoOrder').style.display=orders.length?'none':'block';
+  document.getElementById('ownerUserList').innerHTML=allUsers.map(u=>`<div style="background:#f8f8f8;padding:10px;border-radius:10px;margin-bottom:6px"><b>${u.name}</b> - <span class="phone-big-display">${u.phone}</span></div>`).join('')||'<p style="color:#999">এখনো কেউ রেজিস্টার করেনি</p>';
+}
+
+function updateProductPrice(id){
+  let newP = parseInt(document.getElementById('editPrice_'+id).value);
+  let newO = parseInt(document.getElementById('editOld_'+id).value);
+  if(isNaN(newP) || newP <= 0){alert("সঠিক দাম দিন");return;}
+  let p = products.find(x => x.id == id);
+  if(p){
+    p.price = newP;
+    p.old = isNaN(newO) ? newP : newO;
+    saveProducts(products);
+    renderOwner();
+    alert("পণ্যের দাম আপডেট সফল হয়েছে ✅");
+  }
+}
+
+function addNewProduct(){
+  let name=document.getElementById('newPName').value.trim(),
+      keywords=document.getElementById('newPKeywords').value.trim(),
+      price=parseInt(document.getElementById('newPPrice').value),
+      oldP=parseInt(document.getElementById('newPOld').value)||price,
+      cat=document.getElementById('newPCat').value,
+      hasSize=document.getElementById('hasSizeCheck').checked,
+      sizeTxt=document.getElementById('newPSize').value.trim(),
+      img1=document.getElementById('newPImg').value.trim(),
+      img2=document.getElementById('newPImg2').value.trim(),
+      img3=document.getElementById('newPImg3').value.trim(),
+      sum1=document.getElementById('newPSum1').value.trim(),
+      sum2=document.getElementById('newPSum2').value.trim();
+
+  if(!name||!price||!img1){alert("নাম, দাম এবং ১ম ছবির লিংক অবশ্যই দেন");return;}
+  let imgs=[img1];
+  if(img2) imgs.push(img2);
+  if(img3) imgs.push(img3);
+
+  let sizes=hasSize?(sizeTxt?sizeTxt.split(',').map(s=>s.trim()):["S","M","L","XL"]):[];
+  
+  let newArr = [...products, {
+    id:Date.now(),name,keywords:keywords||name,price,advancePerUnit:500,unitName:"পিছ",stepSize:1,minQty:1,old:oldP,cat,img:img1,imgs:imgs,hasSize,sizes,
+    sum1:sum1||ROYAL_DESC_1,
+    sum2:sum2||ROYAL_DESC_2
+  }];
+
+  saveProducts(newArr);
+  ["newPName","newPKeywords","newPPrice","newPOld","newPSize","newPImg","newPImg2","newPImg3","newPSum1","newPSum2"].forEach(id=>{let el=document.getElementById(id);if(el)el.value="";});
+  document.getElementById('hasSizeCheck').checked=false;
+  document.getElementById('sizeInputBox').style.display='none';
+  renderOwner();
+  alert("পণ্য সফলভাবে এড হয়ে গেছে ✅");
+}
+
+function deleteProduct(id){
+  if(!confirm("ডিলিট করবেন?"))return;
+  let newArr = products.filter(p=>p.id!=id);
+  saveProducts(newArr);
+  renderOwner();
+}
+
+function changeMainImg(src, el){
+  document.getElementById('mainDetailImg').src = src;
+  document.querySelectorAll('.thumb-img').forEach(img => img.classList.remove('active'));
+  el.classList.add('active');
+}
+
+function getInitialStepsForProduct(p){
+  let cfg = getProductConfig(p);
+  return Math.max(1, Math.round(cfg.minQty / cfg.stepSize));
+}
+
+function openProduct(id){
+  clearSearch();
+  let p=products.find(x=>x.id==id) || products[products.length - 1] || products[0];
+  if(!p)return;
+  currentProduct=p;
+  detailStepsCount = getInitialStepsForProduct(p);
+  let cfg = getProductConfig(p);
+  let tot = calcItemTotals(p, detailStepsCount);
+  
+  let productImages = (p.imgs && p.imgs.length > 0) ? p.imgs : [p.img];
+  let galleryHtml = `<div class="box" style="padding:0;overflow:hidden">
+    <img src="${productImages[0]}" id="mainDetailImg" class="detail-img">
+    ${productImages.length > 1 ? `
+      <div class="thumb-row">
+        ${productImages.map((src, idx) => `<img src="${src}" class="thumb-img ${idx===0?'active':''}" onclick="changeMainImg('${src}', this)">`).join('')}
+      </div>
+    ` : ''}
+  </div>`;
+
+  let sumHtml=`<div class="box"><h3>📝 প্রোডাক্ট ডিটেইলস ও ডেস্ক্রিপশন</h3>
+    <div class="summary-box">${p.sum1||ROYAL_DESC_1}</div>
+    <div class="summary-box">${p.sum2||ROYAL_DESC_2}</div>
+  </div>`;
+
+  let detailHtml=`${galleryHtml}
+  <div class="box">
+    <span style="background:#fff0e8;color:#ff4d00;padding:4px 10px;border-radius:20px;font-size:12px;font-weight:700">প্রতি ${cfg.stepSize} ${cfg.unitName} ৳${cfg.pricePerStep} | সর্বনিম্ন ${cfg.minQty} ${cfg.unitName}</span>
+    <h2 style="margin:8px 0">${p.name}</h2>
+    <div><span class="price" style="font-size:24px" id="detailTotalPrice">৳${tot.totalBill}</span> <small style="color:#666" id="detailQtySub">(${tot.qtyLabel})</small></div>
+    <div style="margin-top:8px;font-size:13px;color:#d84315;font-weight:700">অগ্রিম দিতে হবে: <span id="detailAdvPrice">৳${tot.advancePay}</span> (প্রতি ${cfg.stepSize} ${cfg.unitName} ৳${cfg.advancePerStep})</div>
+    <div style="display:flex;align-items:center;gap:10px;margin-top:14px">
+      <b>পরিমাণ:</b>
+      <button class="qty-btn" onclick="changeDetailQty(-1)">-</button>
+      <b id="detailQtyTxt" style="min-width:85px;text-align:center">${tot.qtyLabel}</b>
+      <button class="qty-btn" onclick="changeDetailQty(1)">+</button>
+    </div>
+  </div>
+  ${sumHtml}
+  <div class="sticky-buy">
+    <button class="btn" style="margin:0" onclick="buyNowFromDetail()">Buy Now ➜</button>
+  </div>`;
+
+  document.getElementById('productDetail').innerHTML=detailHtml;
+  showPage('product');
+}
+
+function changeDetailQty(delta){
+  let p = currentProduct || products[products.length - 1] || products[0];
+  let minSteps = getInitialStepsForProduct(p);
+  detailStepsCount = Math.max(minSteps, Math.min(500, detailStepsCount + delta));
+  let tot = calcItemTotals(p, detailStepsCount);
+  document.getElementById('detailQtyTxt').innerText = tot.qtyLabel;
+  document.getElementById('detailQtySub').innerText = `(${tot.qtyLabel})`;
+  document.getElementById('detailTotalPrice').innerText = "৳" + tot.totalBill;
+  document.getElementById('detailAdvPrice').innerText = "৳" + tot.advancePay;
+}
+
+function buyNowFromDetail(){
+  let p = currentProduct || products[products.length - 1] || products[0];
+  let minSteps = getInitialStepsForProduct(p);
+  let steps = Math.max(minSteps, detailStepsCount);
+  cart = [{
+    ...p,
+    stepsCount: steps,
+    qty: steps
+  }];
+  saveCart();
+  updateBadges();
+  showPage('cart');
+  goCheckout();
+}
+
+function saveCart(){localStorage.setItem('cart_orderflow_v1',JSON.stringify(cart));}
+
+function getCartSummary(){
+  let totalBill = 0;
+  let advancePay = 0;
+  let qtyLabels = [];
+  cart.forEach(item=>{
+    let prod = products.find(x=>x.id==item.id) || item;
+    let minSteps = getInitialStepsForProduct(prod);
+    let steps = Math.max(minSteps, parseInt(item.stepsCount||item.qty||minSteps));
+    let t = calcItemTotals(prod, steps);
+    totalBill += t.totalBill;
+    advancePay += t.advancePay;
+    qtyLabels.push(`${prod.name}: ${t.qtyLabel}`);
+  });
+  let duePay = Math.max(0, totalBill - advancePay);
+  return {
+    totalBill,
+    advancePay,
+    duePay,
+    qtyText: qtyLabels.join(", ") || "0"
+  };
+}
+
+function getDeliveryDate(){let d=new Date();d.setDate(d.getDate()+3);return d.toLocaleDateString('bn-BD',{weekday:'long',day:'numeric',month:'long',year:'numeric'});}
+
+function copyNumber(n,m){
+  if(navigator.clipboard && navigator.clipboard.writeText){
+    navigator.clipboard.writeText(n).catch(()=>{});
+  }
+  let tempInput = document.createElement("input");
+  tempInput.value = n;
+  document.body.appendChild(tempInput);
+  tempInput.select();
+  document.execCommand("copy");
+  document.body.removeChild(tempInput);
+  alert(m+" নাম্বার কপি হয়ে গেছে ✅\n"+n);
+}
+
+function showPage(p){
+  document.querySelectorAll('.page').forEach(x=>x.classList.remove('active'));
+  let target = document.getElementById('page-'+p);
+  if(target) target.classList.add('active');
+  if(document.getElementById('nav-'+p)){
+    document.querySelectorAll('.bottom div').forEach(x=>x.classList.remove('active'));
+    document.getElementById('nav-'+p).classList.add('active');
+  }
+  if(p=='account'&&!user){
+    document.querySelectorAll('.bottom div').forEach(x=>x.classList.remove('active'));
+    document.getElementById('nav-account').classList.add('active');
+  }
+  window.scrollTo(0,0);
+  if(p=='cart')renderCart();
+  if(p=='msg'){renderMsg();document.getElementById('msgCount').innerText='0';}
+  if(p=='account')renderAccount();
+  if(p=='noti'){document.getElementById('notiCount').innerText='0';}
+  if(p=='owner')renderOwner();
+  if(p=='cart'){
+    if(user){
+      document.getElementById('cName').value=user.name;
+      document.getElementById('cPhone').value=formatPreservingStyle(user.phone, normalizeDigits(user.phone));
+      document.getElementById('cDistrict').value=user.district||"";
+      document.getElementById('cUpazila').value=user.upazila||"";
+      document.getElementById('cVillage').value=user.village||"";
+      document.getElementById('cRest').value=user.rest||"";
+    }
+  }
+  if(p=='login'&&user){showPage('account');}
+}
+
+function goToSearch(){
+  showPage('home');
+  setTimeout(()=>document.getElementById('searchInp').focus(),100);
+}
+
+function getAdvancedSearchScore(product, query){
+  let name = product.name.toLowerCase().trim();
+  let keywords = (product.keywords || "").toLowerCase().trim();
+  let cat = product.cat.toLowerCase().trim();
+  let price = String(product.price);
+  let q = query.toLowerCase().trim();
+  if(!q) return 1;
+  let score = 0;
+  let keywordList = keywords.split(',').map(k => k.trim());
+  let queryWords = q.split(/\s+/).filter(Boolean);
+  if(name.startsWith(q) || keywordList.some(k => k.startsWith(q))){
+    score += 300 + q.length * 20;
+  }
+  for(let qw of queryWords){
+    if(name.includes(qw)) score += 150 + qw.length * 10;
+    for(let kw of keywordList){
+      if(kw.includes(qw)) score += 200 + qw.length * 15;
+    }
+    if(cat.includes(qw)) score += 50;
+    if(price.includes(qw)) score += 20;
+  }
+  return score;
+}
+
+function doSearch(){
+  showPage('home');
+  let q = document.getElementById('searchInp').value.trim();
+  let banner = document.getElementById('bannerWrap');
+  let flash = document.getElementById('flashBar');
+  if(!q){
+    banner.style.display = 'block';
+    if(flash) flash.style.display = 'flex';
+    render(products);
+    document.getElementById('secTitle').innerText = "🔥 ট্রেন্ডিং কালেকশন";
+    document.getElementById('searchResult').innerText = "";
+    document.getElementById('noResult').style.display = 'none';
+    return;
+  }
+  banner.style.display = 'none';
+  if(flash) flash.style.display = 'none';
+  document.getElementById('secTitle').innerText = "🔍 সার্চ রেজাল্ট";
+  let scored = products
+    .map(p => ({ product: p, score: getAdvancedSearchScore(p, q) }))
+    .filter(item => item.score > 0)
+    .sort((a, b) => b.score - a.score)
+    .map(item => item.product);
+  render(scored);
+  document.getElementById('searchResult').innerText = `"${q}" (${scored.length}টি)`;
+  document.getElementById('noResult').style.display = scored.length ? 'none' : 'block';
+}
+
+function render(list){
+  let gridEl = document.getElementById('grid');
+  if(!gridEl) return;
+  gridEl.innerHTML=list.map(p=>{
+    let cfg = getProductConfig(p);
+    let ic=cart.find(x=>x.id==p.id);
+    let qh=ic?`<div class="qty-box"><button class="qty-btn" onclick="event.stopPropagation();changeQty(${p.id},-1)">-</button><span class="qty-num">${(ic.stepsCount||1)*cfg.stepSize} ${cfg.unitName}</span><button class="qty-btn" onclick="event.stopPropagation();changeQty(${p.id},1)">+</button></div>`:"";
+    return `<div class="card" onclick="openProduct(${p.id})">
+      <div class="card-img-wrap">
+        <img src="${p.img}" alt="${p.name}">
+        <span class="discount-badge">${cfg.stepSize} ${cfg.unitName} = ৳${cfg.pricePerStep}</span>
+      </div>
+      <div class="p">
+        <b>${p.name}</b>
+        <div><span class="price">৳${cfg.pricePerStep}</span> <small style="color:#666">/ ${cfg.stepSize} ${cfg.unitName}</small></div>
+        <div class="rating-star">⭐⭐⭐⭐⭐ (98.8)</div>
+        <div class="btn-row">
+          <button class="btn-buy" style="flex:1" onclick="event.stopPropagation();buyNow(${p.id})">Buy Now</button>
+        </div>
+        ${qh}
+      </div>
+    </div>`;
+  }).join('');
+}
+
+function addMsg(t,img,oid){messages.unshift({text:t,img,time:Date.now(),orderId:oid||null});localStorage.setItem('messages',JSON.stringify(messages));renderMsg();}
+function renderMsg(){document.getElementById('msgList').innerHTML=messages.map(m=>{let oh="";if(m.orderId){let o=orders.find(x=>x.id==m.orderId);if(o){let diff=Date.now()-o.time;let can=diff<2*60*60*1000&&o.status!="cancelled";let mins=Math.floor(Math.max(0,2*60*60*1000-diff)/60000);let locText = [o.district, o.upazila, o.address].filter(Boolean).join(", ");oh=`<div style="background:#f8f8f8;padding:10px;border-radius:10px;margin-top:8px"><b>প্রোডাক্ট: ${o.items} (${o.quantityLabel||""})</b><br><b>নাম্বার:</b> <span class="phone-big-display">${o.phone}</span> | <b>লোকেশন:</b> ${locText}<br>দাম <b>${o.subTotal||o.total}</b> টাকা | অগ্রিম দিতে হবে <b>${o.advancePaid||0}</b> টাকা | বাকি <b>${o.dueAmount||0}</b> টাকা<br>ডেলিভারি: ${o.deliveryDate}<br>স্ট্যাটাস: <b>${o.status=='cancelled'?'❌ ক্যানসেল':'✅ কনফার্ম'}</b><br>${can?`<button class="cancel-btn" onclick="cancelOrder('${o.id}')">❌ ক্যানসেল (${mins} মিনিট বাকি)</button>`:''}</div>`;}}return `<div class="msg"><div style="display:flex;gap:10px">${m.img?`<img src="${m.img}">`:"💬"}<div style="flex:1"><b>${m.text}</b><br><small>${new Date(m.time).toLocaleString('bn-BD')}</small>${oh}</div></div></div>`;}).join('');document.getElementById('noMsg').style.display=messages.length?'none':'block';}
+function cancelOrder(id){if(!confirm("ক্যানসেল করবেন?"))return;let o=orders.find(x=>x.id==id);if(Date.now()-o.time>2*60*60*1000){alert("২ ঘণ্টা পার হয়ে গেছে");return;}o.status="cancelled";localStorage.setItem('myorders',JSON.stringify(orders));addMsg("❌ অর্ডার ক্যানসেল: "+o.items,"");renderMsg();renderAccount();}
+
+function renderCart(){
+  let s = getCartSummary();
+
+  document.getElementById('cartList').innerHTML=cart.map((p,idx)=>{
+    let prod = products.find(x=>x.id==p.id) || p;
+    let minSteps = getInitialStepsForProduct(prod);
+    let steps = Math.max(minSteps, parseInt(p.stepsCount||p.qty||minSteps));
+    let tot = calcItemTotals(prod, steps);
+    return `<div class="cart-item">
+      <img src="${prod.img}" alt="${prod.name}">
+      <div style="flex:1">
+        <b>${prod.name}</b> <span style="color:#ff4d00;font-weight:700">(${tot.qtyLabel})</span><br>
+        <span class="price">মোট বিল: ৳${tot.totalBill}</span> | <small style="color:#d84315;font-weight:700">অগ্রিম: ৳${tot.advancePay}</small>
+        <div class="qty-box" style="justify-content:flex-start">
+          <button class="qty-btn" onclick="changeQtyByIdx(${idx},-1)">-</button>
+          <span class="qty-num">${tot.qtyLabel}</span>
+          <button class="qty-btn" onclick="changeQtyByIdx(${idx},1)">+</button>
+          <button onclick="removeCartByIdx(${idx})" style="background:#ffe8e8;border:none;padding:8px;border-radius:8px">❌</button>
+        </div>
+      </div>
+    </div>`;
+  }).join('');
+
+  document.getElementById('cartEmpty').style.display=cart.length?'none':'block';
+  document.getElementById('cartTotalBox').style.display=cart.length?'block':'none';
+  document.getElementById('checkoutBox').style.display='none';
+  document.getElementById('cartQtyShow').innerText = s.qtyText;
+  document.getElementById('subTotal').innerText = "৳" + s.totalBill;
+  document.getElementById('cartAdvanceShow').innerText = "৳" + s.advancePay;
+  document.getElementById('cartDueShow').innerText = "৳" + s.duePay;
+}
+
+function removeCartByIdx(idx){cart.splice(idx,1);saveCart();renderCart();updateBadges();render(products);}
+
+function changeQty(id,d){
+  let it=cart.find(x=>x.id==id);
+  if(!it)return;
+  let prod = products.find(x=>x.id==id) || it;
+  let minSteps = getInitialStepsForProduct(prod);
+  let nextSteps = Math.max(minSteps, Math.min(500, (it.stepsCount||it.qty||minSteps) + d));
+  it.stepsCount = nextSteps;
+  it.qty = nextSteps;
+  saveCart();renderCart();updateBadges();render(products);
+}
+
+function changeQtyByIdx(idx,d){
+  if(!cart[idx])return;
+  let prod = products.find(x=>x.id==cart[idx].id) || cart[idx];
+  let minSteps = getInitialStepsForProduct(prod);
+  let nextSteps = Math.max(minSteps, Math.min(500, (cart[idx].stepsCount||cart[idx].qty||minSteps) + d));
+  cart[idx].stepsCount = nextSteps;
+  cart[idx].qty = nextSteps;
+  saveCart();renderCart();updateBadges();render(products);
+}
+
+function updateBadges(){
+  let totalCount = cart.reduce((s,item)=>{
+    let prod = products.find(x=>x.id==item.id) || item;
+    let cfg = getProductConfig(prod);
+    let minSteps = getInitialStepsForProduct(prod);
+    let steps = Math.max(minSteps, parseInt(item.stepsCount||item.qty||minSteps));
+    return s + (steps * cfg.stepSize);
+  }, 0);
+  document.getElementById('cartCount').innerText = totalCount;
+}
+
+function renderAccount(){document.getElementById('notLogin').style.display=user?'none':'block';document.getElementById('isLogin').style.display=user?'block':'none';if(user){document.getElementById('profileName').innerText=user.name;document.getElementById('profilePhone').innerText=user.phone;document.getElementById('avatarLetter').innerText=user.name.charAt(0).toUpperCase();document.getElementById('profilePoints').innerText=points;document.getElementById('editName').value=user.name;document.getElementById('editPhone').value=formatPreservingStyle(user.phone, normalizeDigits(user.phone));document.getElementById('editDistrict').value=user.district||"";document.getElementById('editUpazila').value=user.upazila||"";document.getElementById('editVillage').value=user.village||"";document.getElementById('editAddress').value=user.rest||"";document.getElementById('profileAddress').innerText=user.district?`${user.district}, ${user.upazila||""}, ${user.village||""}, ${user.rest||""}`:"এখনো সেভ হয়নি";let mo=orders.filter(o=>normalizeDigits(o.phone)==normalizeDigits(user.phone));document.getElementById('userOrderHistory').innerHTML=mo.slice().reverse().map(o=>`<div class="order-card"><b>📦 ${o.items} (${o.quantityLabel||""})</b><br>📞 নাম্বার: <span class="phone-big-display">${o.phone}</span> | 📍 লোকেশন: ${o.district||""}, ${o.upazila||""}, ${o.address||""}<br>💰 মোট দাম: ৳${o.subTotal||o.total} | অগ্রিম দিতে হবে: ৳${o.advancePaid||0} | বাকি: ৳${o.dueAmount||0}<br>🚚 ${o.deliveryDate}<br>স্ট্যাটাস: ${o.status=='cancelled'?'❌ ক্যানসেল':'✅ কনফার্ম'}</div>`).join('');document.getElementById('noHistory').style.display=mo.length?'none':'block';}}
+
+function register(){
+  let n=document.getElementById('rName').value.trim(),
+      ph=document.getElementById('rPhone').value.trim(),
+      pa=document.getElementById('rPass').value;
+  document.getElementById('rError').innerText="";
+  document.getElementById('rMsg').innerText="";
+  if(!n||!ph||!pa){document.getElementById('rError').innerText="❌ সব ঘর পূরণ করেন";return;}
+  if(!isValidPhone(ph)){document.getElementById('regPhoneError').style.display='block';return;}else{document.getElementById('regPhoneError').style.display='none';}
+  if(pa.length<4){document.getElementById('rError').innerText="❌ পাসওয়ার্ড কমপক্ষে ৪ ডিজিট দেন";return;}
+  let normPh = normalizeDigits(ph);
+  if(allUsers.find(u=>normalizeDigits(u.phone)==normPh)){document.getElementById('rError').innerText="❌ এই নাম্বারে আগে অ্যাকাউন্ট আছে, লগইন করেন";setTimeout(()=>showPage('login'),1200);return;}
+  user={name:n,phone:ph,pass:pa,createdAt:Date.now(),district:"",upazila:"",village:"",rest:""};
+  localStorage.setItem('user',JSON.stringify(user));
+  allUsers.push(user);
+  localStorage.setItem('allUsers',JSON.stringify(allUsers));
+  document.getElementById('rMsg').innerText="✅ রেজিস্ট্রেশন সফল! মোবাইলে সেভ হয়ে গেছে";
+  addMsg("স্বাগতম "+n+"! আপনার অ্যাকাউন্ট সেভ হয়ে গেছে ✅","");
+  setTimeout(()=>{showPage('account');},800);
+}
+
+function login(){
+  let ph=document.getElementById('lPhone').value.trim(),
+      pa=document.getElementById('lPass').value;
+  document.getElementById('lError').innerText="";
+  document.getElementById('lMsg').innerText="";
+  if(!ph||!pa){document.getElementById('lError').innerText="❌ নাম্বার-পাসওয়ার্ড দেন";return;}
+  if(!isValidPhone(ph)){document.getElementById('lError').innerText="❌ মোবাইল নাম্বার ভুল (০১৩, ০১৮, ০১৭, ০১৯, ০১৬, ০১৫ দিয়ে শুরু এবং ১১ ডিজিট হতে হবে)";return;}
+  let normPh = normalizeDigits(ph);
+  let s=allUsers.find(u=>normalizeDigits(u.phone)==normPh);
+  if(!s){document.getElementById('lError').innerText="❌ এই নাম্বারে অ্যাকাউন্ট নেই, আগে রেজিস্ট্রেশন করেন";setTimeout(()=>showPage('register'),1200);return;}
+  if(s.pass!==pa){document.getElementById('lError').innerText="❌ পাসওয়ার্ড ভুল";return;}
+  user=s;
+  localStorage.setItem('user',JSON.stringify(user));
+  document.getElementById('lMsg').innerText="✅ লগইন সফল!";
+  addMsg("লগইন সফল! স্বাগতম "+user.name,"");
+  setTimeout(()=>{showPage('account');},600);
+}
+
+function logout(){if(!confirm("লগআউট করবেন?"))return;localStorage.removeItem('user');user=null;renderAccount();showPage('account');}
+
+function saveProfile(){
+  if(!user){alert("আগে লগইন করেন");showPage('login');return;}
+  let newPh = document.getElementById('editPhone').value.trim();
+  if(!isValidPhone(newPh)){alert("❌ মোবাইল নাম্বার ভুল (০১৩, ০১৮, ০১৭, ০১৯, ০১৬, ০১৫ দিয়ে শুরু এবং ১১ ডিজিট হতে হবে)");return;}
+  let oldNorm = normalizeDigits(user.phone);
+  user.name=document.getElementById('editName').value.trim()||user.name;
+  user.phone=newPh;
+  user.district=document.getElementById('editDistrict').value.trim();
+  user.upazila=document.getElementById('editUpazila').value.trim();
+  user.village=document.getElementById('editVillage').value.trim();
+  user.rest=document.getElementById('editAddress').value.trim();
+  localStorage.setItem('user',JSON.stringify(user));
+  let i=allUsers.findIndex(u=>normalizeDigits(u.phone)==oldNorm);
+  if(i>=0)allUsers[i]=user;else allUsers.push(user);
+  localStorage.setItem('allUsers',JSON.stringify(allUsers));
+  document.getElementById('saveMsg').innerText="সেভ হয়ে গেছে ✅";
+  renderAccount();
+}
+
+function buyNow(id){
+  let p=products.find(x=>x.id==id) || products[products.length - 1] || products[0];
+  let minSteps = getInitialStepsForProduct(p);
+  cart=[{...p,stepsCount:minSteps,qty:minSteps}];
+  saveCart();
+  updateBadges();
+  clearSearch();
+  showPage('cart');
+  goCheckout();
+}
+
+function goCheckout(){
+  if(!cart.length){alert("কার্ট খালি");return;}
+  document.getElementById('checkoutBox').style.display='block';
+  let s = getCartSummary();
+
+  document.getElementById('checkoutSummary').innerHTML = cart.map(item=>{
+    let prod = products.find(x=>x.id==item.id) || item;
+    let minSteps = getInitialStepsForProduct(prod);
+    let steps = Math.max(minSteps, parseInt(item.stepsCount||item.qty||minSteps));
+    let tot = calcItemTotals(prod, steps);
+    return `<div style="display:flex;justify-content:space-between;padding:8px 0"><span>${prod.name} (${tot.qtyLabel})</span><b>৳${tot.totalBill}</b></div>`;
+  }).join('') +
+  `<div style="display:flex;justify-content:space-between;padding:4px 0"><span>মোট পরিমাণ</span><b>${s.qtyText}</b></div>` +
+  `<div style="display:flex;justify-content:space-between;padding:4px 0"><span>মোট দাম</span><b>৳${s.totalBill}</b></div>` +
+  `<div style="display:flex;justify-content:space-between;padding:4px 0;color:#d84315"><span>অগ্রিম দিতে হবে</span><b>৳${s.advancePay}</b></div>` +
+  `<div style="display:flex;justify-content:space-between;padding:6px 0;border-top:1px dashed #ddd"><b>বাকি বিল (হাতে পেয়ে)</b><b style="color:#ff4d00">৳${s.duePay}</b></div>`;
+
+  document.getElementById('deliveryDate').innerText = getDeliveryDate();
+  document.getElementById('checkoutBox').scrollIntoView({behavior:'smooth'});
+}
+
+function placeOrder(){
+  let name=document.getElementById('cName').value.trim(),
+      phone=document.getElementById('cPhone').value.trim(),
+      dist=document.getElementById('cDistrict').value.trim(),
+      upa=document.getElementById('cUpazila').value.trim(),
+      vil=document.getElementById('cVillage').value.trim(),
+      rest=document.getElementById('cRest').value.trim();
+      
+  if(!name||!phone||!dist||!upa||!vil||!rest){alert("সব ঘর পূরণ করেন, কোনো ঘর খালি রাখা যাবে না");return;}
+  if(!isValidPhone(phone)){document.getElementById('phoneError').style.display='block';alert("❌ মোবাইল নাম্বার ভুল (০১৩, ০১৮, ০১৭, ০১৯, ০১৬, ০১৫ দিয়ে শুরু এবং ১১ ডিজিট হতে হবে)");return;}
+  document.getElementById('phoneError').style.display='none';
+
+  let s = getCartSummary();
+  let firstCartItem = cart[0] || products[products.length - 1] || products[0];
+  let firstProd = products.find(x=>x.id==firstCartItem.id) || firstCartItem;
+  let firstMinSteps = getInitialStepsForProduct(firstProd);
+  let firstSteps = Math.max(firstMinSteps, parseInt(firstCartItem.stepsCount||firstCartItem.qty||firstMinSteps));
+  let firstTot = calcItemTotals(firstProd, firstSteps);
+
+  let items = cart.map(item=>{
+    let prod = products.find(x=>x.id==item.id) || item;
+    let minSteps = getInitialStepsForProduct(prod);
+    let steps = Math.max(minSteps, parseInt(item.stepsCount||item.qty||minSteps));
+    return `${prod.name} (${calcItemTotals(prod, steps).qtyLabel})`;
+  }).join(", ");
+
+  let fullLocation = `${dist}, ${upa}, ${vil}, ${rest}`;
+  let firstImg = firstProd.img || "https://imgshare.cc/i/r1e7u9ut.webp";
+  let productName = firstProd.name || "Royal Challenge Classic Malt Whisky";
+  let dd = getDeliveryDate();
+  let oid = "ORD"+Date.now();
+  
+  let orderData = {
+    id:oid,
+    items,
+    productName,
+    productImg:firstImg,
+    quantityLabel:s.qtyText,
+    subTotal:s.totalBill,
+    advancePaid:s.advancePay,
+    dueAmount:s.duePay,
+    total:s.totalBill,
+    callConfirmNumber:"09658825851",
+    deliveryDate:dd,
+    time:Date.now(),
+    status:"confirmed",
+    name,
+    phone,
+    district:dist,
+    upazila:upa,
+    address:vil+", "+rest,
+    fullLocation
+  };
+  
+  orders.push(orderData);
+  localStorage.setItem('myorders',JSON.stringify(orders));
+  sendTelegramOrderNotification(orderData);
+
+  points+=20;
+  localStorage.setItem('points',points);
+  
+  addMsg(`✅ অর্ডার কনফার্ম! প্রোডাক্ট: ${items} | নাম্বার: ${phone} | লোকেশন: ${fullLocation} | পরিমাণ: ${s.qtyText} | দাম ${s.totalBill} টাকা | অগ্রিম দিতে হবে ${s.advancePay} টাকা | বাকি ${s.duePay} টাকা`,"",oid);
+  cart=[];
+  saveCart();
+  updateBadges();
+  document.getElementById('msgCount').innerText='1';
+  renderCart();
+  render(products);
+  document.getElementById('earnedPoints').innerText=20;
+  document.getElementById('totalPointsThank').innerText=points;
+
+  document.getElementById('thankOrderInfo').innerHTML = `
+    <div style="display:flex;gap:12px;align-items:center;margin-bottom:12px">
+      <img src="${firstImg}" alt="${productName}" style="width:84px;height:84px;border-radius:12px;object-fit:cover;border:1px solid #eee">
+      <div>
+        <h3 style="margin:0">${productName}</h3>
+        <div style="color:#ff4d00;font-weight:800;margin-top:4px">${firstTot.qtyLabel}</div>
+      </div>
+    </div>
+    <div style="background:#f8f8f8;padding:10px;border-radius:10px;margin-bottom:10px;font-size:13px;line-height:1.6">
+      <b>নাম:</b> ${name}<br>
+      <b>নাম্বার:</b> <span class="phone-big-display">${phone}</span><br>
+      <b>লোকেশন:</b> ${fullLocation}
+    </div>
+    <div style="background:#fff7ed;padding:12px;border-radius:12px;line-height:1.8;font-size:15px">
+      মোট দাম: <b>৳${s.totalBill}</b> | বাকি টাকা: <b>৳${s.duePay}</b>
+    </div>
+    <div class="advance-due-box">
+      অগ্রিম দিতে হবে: ৳${s.advancePay}
+    </div>
+    <div class="call-confirm-box">
+      <div class="call-confirm-title">এই নাম্বারে কল করে অডার কনফার্ম করুন</div>
+      <div class="call-confirm-num" onclick="copyNumber('09658825851','কল কনফার্ম')">09658825851 📋</div>
+      <div class="call-confirm-sub">নাম্বারে ক্লিক করলে নাম্বার কপি হবে</div>
+    </div>
+    <div class="due-banner">${s.duePay} টাকা পোডাক্ট হাতে পেয়ে দিবেন।</div>
+  `;
+  showPage('thankyou');
+}
+
+renderMsg();renderCart();renderAccount();updateBadges();render(products);
+</script></body></html>
